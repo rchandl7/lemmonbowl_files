@@ -22,6 +22,17 @@
         "Bottom Weeks": []
     },
     {
+        "Team": "InIt2WinIt BeNnEtT",
+        "Total Winnings": 90.0,
+        "Top Weeks": [
+            "2",
+            "12"
+        ],
+        "Bottom Weeks": [
+            "7"
+        ]
+    },
+    {
         "Team": "ICEBOX",
         "Total Winnings": 90.0,
         "Top Weeks": [
@@ -39,16 +50,6 @@
             "3"
         ],
         "Bottom Weeks": []
-    },
-    {
-        "Team": "InIt2WinIt BeNnEtT",
-        "Total Winnings": 40.0,
-        "Top Weeks": [
-            "2"
-        ],
-        "Bottom Weeks": [
-            "7"
-        ]
     },
     {
         "Team": "Cho-Kon It",
@@ -77,6 +78,14 @@
         "Top Weeks": [],
         "Bottom Weeks": [
             "10"
+        ]
+    },
+    {
+        "Team": "team",
+        "Total Winnings": -10.0,
+        "Top Weeks": [],
+        "Bottom Weeks": [
+            "12"
         ]
     },
     {
