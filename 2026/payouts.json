@@ -52,6 +52,14 @@
         "Bottom Weeks": []
     },
     {
+        "Team": "SLICK RICK",
+        "Total Winnings": 50.0,
+        "Top Weeks": [
+            "13"
+        ],
+        "Bottom Weeks": []
+    },
+    {
         "Team": "Cho-Kon It",
         "Total Winnings": 40.0,
         "Top Weeks": [
@@ -73,19 +81,20 @@
         ]
     },
     {
-        "Team": "Crosstown Traffic",
-        "Total Winnings": -10.0,
-        "Top Weeks": [],
-        "Bottom Weeks": [
-            "10"
-        ]
-    },
-    {
         "Team": "team",
         "Total Winnings": -10.0,
         "Top Weeks": [],
         "Bottom Weeks": [
             "12"
+        ]
+    },
+    {
+        "Team": "Crosstown Traffic",
+        "Total Winnings": -20.0,
+        "Top Weeks": [],
+        "Bottom Weeks": [
+            "10",
+            "13"
         ]
     },
     {
