@@ -1,5 +1,15 @@
 [
     {
+        "Team": "Charlie Kirk LOL",
+        "Total Winnings": 650.0,
+        "Top Weeks": [
+            "5",
+            "6",
+            "14"
+        ],
+        "Bottom Weeks": []
+    },
+    {
         "Team": "GetoffmyDitka Ditka",
         "Total Winnings": 130.0,
         "Top Weeks": [
@@ -11,15 +21,6 @@
             "3",
             "5"
         ]
-    },
-    {
-        "Team": "Charlie Kirk LOL",
-        "Total Winnings": 100.0,
-        "Top Weeks": [
-            "5",
-            "6"
-        ],
-        "Bottom Weeks": []
     },
     {
         "Team": "InIt2WinIt BeNnEtT",
@@ -44,20 +45,22 @@
         ]
     },
     {
-        "Team": "Good Vibes",
-        "Total Winnings": 50.0,
-        "Top Weeks": [
-            "3"
-        ],
-        "Bottom Weeks": []
-    },
-    {
         "Team": "SLICK RICK",
         "Total Winnings": 50.0,
         "Top Weeks": [
             "13"
         ],
         "Bottom Weeks": []
+    },
+    {
+        "Team": "Good Vibes",
+        "Total Winnings": 40.0,
+        "Top Weeks": [
+            "3"
+        ],
+        "Bottom Weeks": [
+            "14"
+        ]
     },
     {
         "Team": "Cho-Kon It",
